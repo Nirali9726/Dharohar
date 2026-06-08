@@ -1,8 +1,9 @@
 
    
    {
- 
-  "homepage": "https://Nirali9726.github.io/Dharohar",
+ "homepage": "https://nirali9726.github.io/Dharohar",
+   "predeploy": "npm run build",
+   "deploy": "gh-pages -d build"
   "name": "dharohar",
   "version": "0.1.0",
   "private": true,
