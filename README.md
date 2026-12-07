@@ -1,70 +1,84 @@
-# Getting Started with Create React App
+# Dharohar — Ancient India Reimagined
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Dharohar** is an interactive journey through the knowledge, ideas, and cultural legacy of ancient India. Explore themed realms, discover short stories, test what you've learned, and solve a portrait puzzle.
 
-## Available Scripts
+🌐 **Live website:** https://nirali9726.github.io/Dharohar/
 
-In the project directory, you can run:
+## Explore the project
 
-### `npm start`
+The experience includes eight realms:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Mathematics** — गणित
+- **Astronomy** — खगोल
+- **Philosophy** — दर्शन
+- **Trade** — व्यापार
+- **Architecture** — स्थापत्य
+- **Art** — कला
+- **Ayurveda** — आयुर्वेद
+- **War Strategy** — युद्ध नीति
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Within each realm, explore interactive objects to reveal stories and track your discoveries. You can also:
 
-### `npm test`
+- Take the **Test Your Knowledge** quiz.
+- Play **The Hidden Portrait**: find nine fragments and assemble them into a puzzle.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Built with
 
-### `npm run build`
+- [React](https://react.dev/) and [React Router](https://reactrouter.com/)
+- [GSAP](https://gsap.com/) for interface animations
+- CSS for styling and layouts
+- GitHub Pages for deployment
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Run locally
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+You'll need [Node.js](https://nodejs.org/) and npm installed.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clone the repository:
 
-### `npm run eject`
+   ```bash
+   git clone https://github.com/Nirali9726/Dharohar.git
+   cd Dharohar
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. Install dependencies:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+   ```bash
+   npm install
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. Start the development server:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+   ```bash
+   npm start
+   ```
 
-## Learn More
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Available scripts
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+| Command | Description |
+| --- | --- |
+| `npm start` | Runs the app in development mode. |
+| `npm test` | Runs the test suite. |
+| `npm run build` | Creates an optimized production build in the `build` folder. |
+| `npm run deploy` | Builds the app and deploys the `build` folder to GitHub Pages. |
 
-### Code Splitting
+## Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The project is configured for GitHub Pages at:
 
-### Analyzing the Bundle Size
+https://nirali9726.github.io/Dharohar/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+To deploy an updated production build, run:
 
-### Making a Progressive Web App
+```bash
+npm run deploy
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Contributing
 
-### Advanced Configuration
+Suggestions, bug reports, and improvements are welcome. For a change, create a branch, make your updates, and open a pull request with a clear description of what you changed.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Made with curiosity and respect for India's heritage. 🇮🇳
